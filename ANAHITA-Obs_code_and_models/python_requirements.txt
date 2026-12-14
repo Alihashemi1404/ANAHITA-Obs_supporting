@@ -1,0 +1,21 @@
+# notebook
+numpy
+pandas
+xarray
+netCDF4
+matplotlib
+# production and evaluation code
+scipy
+h5py
+pyarrow
+numba
+pyproj
+geopandas
+shapely
+rasterio
+cfgrib
+eccodes
+cdsapi>=0.7.7
+joblib
+scikit-learn==1.9.1
+catboost==1.2.7

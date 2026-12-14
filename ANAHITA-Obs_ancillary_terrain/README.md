@@ -1,0 +1,10 @@
+# ANAHITA-Obs ancillary terrain fields
+
+| File | Content |
+|---|---|
+| `ANAHITA-Obs_elevation_and_static_fields_0p04deg.nc` | On the ANAHITA-Obs 0.04° grid (370 × 484, EPSG:4326, latitude north to south): `iran_mask` (97,569 cells), `elevation_mean`, `elevation_min`, `elevation_max`, `elevation_std` and `n_pixels_30m` of the 30 m SRTM DEM aggregated to each cell (mean of the pixels whose centres fall in the cell), `cell_area` (km², cells inside Iran; mean 16.63 km²), and the static terrain-based Tmin constraint fields `tmin_terrain_constraint_flag` (0 in domain, 1 taper zone, 2 core cell without regression residual, 255 outside support) and `tmin_residual_weight` (scale 0.01). |
+| `ANAHITA-Obs_terrain_predictors_1km_LCC.tif` | The 13 DEM-derived terrain predictors of the temperature residual models, from Copernicus DEM GLO-90 averaged to 1 km in a Lambert conformal conic projection (+proj=lcc +lat_1=25 +lat_2=40 +lat_0=32.5 +lon_0=53.5 +datum=WGS84 +units=m) with a 30-km buffer around Iran. Bands: `elevation_1km_m`, `slope_deg`, `northness` (cos aspect), `eastness` (sin aspect), and `tpi`, `relief`, `elev_sd` at 5, 15 and 30 km (windows of 5 × 5, 15 × 15 and 31 × 31 cells). TPI = central elevation minus window mean; relief = window maximum minus minimum; elev_sd = window standard deviation. Float32, nodata −9999. |
+
+The temperature models use 15 terrain predictors: the 13 bands above plus `era5land_elevation_m` (ERA5-Land orography) and `dem1km_minus_era5land_elevation_m`. The two ERA5-Land-based predictors are not redistributed; compute them from the ERA5-Land geopotential (C3S) with the code in `ANAHITA-Obs_code_and_models/`. Predictors are sampled at stations and grid cells by NaN-aware bilinear interpolation. Station ground elevation is used only in quality control, never as a predictor.
+
+Licence: CC BY 4.0. Copernicus DEM GLO-90 © DLR e.V. 2010–2014 and © Airbus Defence and Space GmbH 2014–2018, provided under COPERNICUS by the European Union and ESA. SRTM: Farr et al. (2007).

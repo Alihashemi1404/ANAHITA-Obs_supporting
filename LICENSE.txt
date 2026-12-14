@@ -1,0 +1,49 @@
+ANAHITA-Obs: daily precipitation, maximum and minimum temperature for Iran on a 0.04-degree grid, 1985-2020
+Dataset DOI: 10.5281/zenodo.24401198
+
+Copyright (c) 2026 the authors: Hossein Salehi, Mohammad Sadegh Pourinezhad, Mohadeseh Soheili,
+Alireza Razeghi Haghighi, Poya Fakour, Babak Ghazi, Saied Pirasteh, Hossein Tabari.
+
+======================================================================
+1. DATA (all NetCDF files, CSV tables, documentation and figures)
+======================================================================
+Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+Full text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You are free to share and adapt the data for any purpose, including commercially,
+provided that you give appropriate credit (cite the dataset DOI and the data paper),
+provide a link to the licence, and indicate if changes were made.
+
+Third-party sources:
+- Terrain predictors are derived from the Copernicus DEM GLO-90: (c) DLR e.V. 2010-2014 and
+  (c) Airbus Defence and Space GmbH 2014-2018, provided under COPERNICUS by the European Union and ESA.
+- Temperature fields are derived from ERA5-Land (Munoz-Sabater et al., 2021), Copernicus Climate
+  Change Service (C3S). ERA5-Land data themselves are not redistributed.
+- Station observations were provided by the Iran Meteorological Organization (IRIMO) and the
+  Iran Water Resources Management Company (TAMAB). They are not redistributed.
+
+======================================================================
+2. CODE (all files in ANAHITA-Obs_code_and_models and the notebook ANAHITA-Obs_data_access.ipynb)
+======================================================================
+MIT License
+
+Copyright (c) 2026 Hossein Salehi, Mohammad Sadegh Pourinezhad, Mohadeseh Soheili,
+Alireza Razeghi Haghighi, Poya Fakour, Babak Ghazi, Saied Pirasteh, Hossein Tabari
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
